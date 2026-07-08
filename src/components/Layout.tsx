@@ -4,7 +4,9 @@ import { useAuth } from '../store/auth'
 const nav = [
   { to: '/search', label: 'Search', icon: '🔍' },
   { to: '/knowledge', label: 'Knowledge', icon: '📄' },
+  { to: '/feed', label: 'Feed', icon: '📰' },
   { to: '/notifications', label: 'Notifications', icon: '🔔' },
+  { to: '/admin', label: 'Org Settings', icon: '🛠️' },
 ]
 
 export function Layout() {
