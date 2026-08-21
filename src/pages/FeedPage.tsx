@@ -74,7 +74,8 @@ export function FeedPage() {
           <div key={it.itemId} className="rounded-xl border border-slate-200 bg-white p-4">
             <div className="text-sm font-medium text-slate-800">{it.title}</div>
             <div className="mt-0.5 text-[11px] text-slate-400">
-              {it.type} · space {it.spaceId.slice(0, 8)}… · {new Date(it.createdAt).toLocaleString()}
+              {it.type} · space {it.spaceId.slice(0, 8)}… ·{' '}
+              {new Date(it.createdAt).toLocaleString()}
             </div>
           </div>
         ))}

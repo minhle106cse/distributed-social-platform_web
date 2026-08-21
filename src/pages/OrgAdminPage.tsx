@@ -64,8 +64,7 @@ export function OrgAdminPage() {
   const updateRolePermissions = useMutation({
     mutationFn: ({ role, permissions }: { role: string; permissions: string[] }) =>
       api.patch(`/orgs/${orgId}/role-permissions/${role}`, { permissions }),
-    onSuccess: () =>
-      qc.invalidateQueries({ queryKey: ['org-admin', 'role-permissions', orgId] }),
+    onSuccess: () => qc.invalidateQueries({ queryKey: ['org-admin', 'role-permissions', orgId] }),
     onError: (e) => setError(e instanceof ApiError ? e.message : 'Update role permissions failed'),
   })
 

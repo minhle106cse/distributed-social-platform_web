@@ -19,8 +19,7 @@ export function SearchPage() {
   const [summarize, setSummarize] = useState(true)
 
   const search = useMutation({
-    mutationFn: (q: string) =>
-      api.post<SearchResult>('/search', { query: q, topK: 5, summarize }),
+    mutationFn: (q: string) => api.post<SearchResult>('/search', { query: q, topK: 5, summarize }),
   })
 
   function submit(e: React.FormEvent) {
@@ -53,7 +52,11 @@ export function SearchPage() {
       </form>
 
       <label className="mt-2 flex items-center gap-2 text-xs text-slate-400">
-        <input type="checkbox" checked={summarize} onChange={(e) => setSummarize(e.target.checked)} />
+        <input
+          type="checkbox"
+          checked={summarize}
+          onChange={(e) => setSummarize(e.target.checked)}
+        />
         Generate AI summary (RAG)
       </label>
 

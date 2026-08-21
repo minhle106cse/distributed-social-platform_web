@@ -64,8 +64,8 @@ export function SystemAdminRolesPage() {
     <div>
       <h1 className="text-xl font-semibold text-slate-800">Roles & Permissions</h1>
       <p className="mb-5 text-sm text-slate-400">
-        Platform-wide System RBAC (auth-service) — who can call which API at all, independent of
-        any organization.
+        Platform-wide System RBAC (auth-service) — who can call which API at all, independent of any
+        organization.
       </p>
 
       {error && <p className="mb-3 text-xs text-rose-600">{error}</p>}
